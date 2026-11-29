@@ -8,7 +8,7 @@ MySQL, a Neo4j graph and the Tableau dashboards change, so you can watch the ana
 > streaming platform, and it contains no machine-learning model. Every number comes from counting
 > the real events in the dataset.
 
-Author: Ritam Rabha  
+Authors: Ritam Rabha, Rishiraj Karn
 
 ---
 
