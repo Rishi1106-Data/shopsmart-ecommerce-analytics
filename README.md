@@ -19,13 +19,14 @@ Authors: Ritam Rabha, Rishiraj Karn
 3. [Data](#data)
 4. [Repository contents](#repository-contents)
 5. [Requirements](#requirements)
-6. [How to run it (manual order)](#how-to-run-it-manual-order)
-7. [The replay engine](#the-replay-engine)
-8. [Dashboards](#dashboards)
-9. [Results and measurements](#results-and-measurements)
-10. [Scope and limitations](#scope-and-limitations)
-11. [Status](#status)
-12. [Credits and licence](#credits-and-licence)
+6. [Run it with Docker (recommended)](#run-it-with-docker-recommended)
+7. [How to run it without Docker (manual order)](#how-to-run-it-without-docker-manual-order)
+8. [The replay engine](#the-replay-engine)
+9. [Dashboards](#dashboards)
+10. [Results and measurements](#results-and-measurements)
+11. [Scope and limitations](#scope-and-limitations)
+12. [Status](#status)
+13. [Credits and licence](#credits-and-licence)
 
 ---
 
